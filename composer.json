@@ -1,0 +1,51 @@
+{
+    "name": "nexmailpro/laravel",
+    "description": "Official Laravel integration for the NexMailPro email verification API.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "nexmailpro",
+        "laravel",
+        "email-verification",
+        "sdk"
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/console": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/validation": "^10.0|^11.0|^12.0",
+        "nexmailpro/php-sdk": "^1.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0",
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "NexMailPro\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NexMailPro\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit -c phpunit.xml.dist"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NexMailPro\\Laravel\\NexMailProServiceProvider"
+            ],
+            "aliases": {
+                "NexMailPro": "NexMailPro\\Laravel\\Facades\\NexMailPro"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
